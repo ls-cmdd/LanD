@@ -1,3 +1,2 @@
 # LanD
 
-Created with ZiptoGit.
